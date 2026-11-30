@@ -1,0 +1,386 @@
+[
+  {
+    "n": 1000,
+    "situacao": "Aleatória",
+    "algoritmo": "Bubble Sort",
+    "tempo_ms": 32.08,
+    "comparacoes": 497904,
+    "trocas": 244195
+  },
+  {
+    "n": 1000,
+    "situacao": "Aleatória",
+    "algoritmo": "Insertion Sort",
+    "tempo_ms": 14.89,
+    "comparacoes": 245190,
+    "trocas": 244195
+  },
+  {
+    "n": 1000,
+    "situacao": "Aleatória",
+    "algoritmo": "Selection Sort",
+    "tempo_ms": 24.96,
+    "comparacoes": 499500,
+    "trocas": 990
+  },
+  {
+    "n": 1000,
+    "situacao": "Aleatória",
+    "algoritmo": "Merge Sort",
+    "tempo_ms": 1.33,
+    "comparacoes": 8678,
+    "trocas": 9976
+  },
+  {
+    "n": 1000,
+    "situacao": "Ordenada",
+    "algoritmo": "Bubble Sort",
+    "tempo_ms": 0.04,
+    "comparacoes": 999,
+    "trocas": 0
+  },
+  {
+    "n": 1000,
+    "situacao": "Ordenada",
+    "algoritmo": "Insertion Sort",
+    "tempo_ms": 0.09,
+    "comparacoes": 999,
+    "trocas": 0
+  },
+  {
+    "n": 1000,
+    "situacao": "Ordenada",
+    "algoritmo": "Selection Sort",
+    "tempo_ms": 16.04,
+    "comparacoes": 499500,
+    "trocas": 0
+  },
+  {
+    "n": 1000,
+    "situacao": "Ordenada",
+    "algoritmo": "Merge Sort",
+    "tempo_ms": 0.95,
+    "comparacoes": 4932,
+    "trocas": 9976
+  },
+  {
+    "n": 1000,
+    "situacao": "Inversa",
+    "algoritmo": "Bubble Sort",
+    "tempo_ms": 40.02,
+    "comparacoes": 499500,
+    "trocas": 499500
+  },
+  {
+    "n": 1000,
+    "situacao": "Inversa",
+    "algoritmo": "Insertion Sort",
+    "tempo_ms": 29.06,
+    "comparacoes": 499500,
+    "trocas": 499500
+  },
+  {
+    "n": 1000,
+    "situacao": "Inversa",
+    "algoritmo": "Selection Sort",
+    "tempo_ms": 16.97,
+    "comparacoes": 499500,
+    "trocas": 500
+  },
+  {
+    "n": 1000,
+    "situacao": "Inversa",
+    "algoritmo": "Merge Sort",
+    "tempo_ms": 0.92,
+    "comparacoes": 5044,
+    "trocas": 9976
+  },
+  {
+    "n": 1000,
+    "situacao": "Repetidos",
+    "algoritmo": "Bubble Sort",
+    "tempo_ms": 44.75,
+    "comparacoes": 496944,
+    "trocas": 228989
+  },
+  {
+    "n": 1000,
+    "situacao": "Repetidos",
+    "algoritmo": "Insertion Sort",
+    "tempo_ms": 14.6,
+    "comparacoes": 229985,
+    "trocas": 228989
+  },
+  {
+    "n": 1000,
+    "situacao": "Repetidos",
+    "algoritmo": "Selection Sort",
+    "tempo_ms": 16.97,
+    "comparacoes": 499500,
+    "trocas": 947
+  },
+  {
+    "n": 1000,
+    "situacao": "Repetidos",
+    "algoritmo": "Merge Sort",
+    "tempo_ms": 1.36,
+    "comparacoes": 8666,
+    "trocas": 9976
+  },
+  {
+    "n": 2000,
+    "situacao": "Aleatória",
+    "algoritmo": "Bubble Sort",
+    "tempo_ms": 143.53,
+    "comparacoes": 1998769,
+    "trocas": 1019689
+  },
+  {
+    "n": 2000,
+    "situacao": "Aleatória",
+    "algoritmo": "Insertion Sort",
+    "tempo_ms": 65.71,
+    "comparacoes": 1021684,
+    "trocas": 1019689
+  },
+  {
+    "n": 2000,
+    "situacao": "Aleatória",
+    "algoritmo": "Selection Sort",
+    "tempo_ms": 66.87,
+    "comparacoes": 1999000,
+    "trocas": 1996
+  },
+  {
+    "n": 2000,
+    "situacao": "Aleatória",
+    "algoritmo": "Merge Sort",
+    "tempo_ms": 2.8,
+    "comparacoes": 19363,
+    "trocas": 21952
+  },
+  {
+    "n": 2000,
+    "situacao": "Ordenada",
+    "algoritmo": "Bubble Sort",
+    "tempo_ms": 0.09,
+    "comparacoes": 1999,
+    "trocas": 0
+  },
+  {
+    "n": 2000,
+    "situacao": "Ordenada",
+    "algoritmo": "Insertion Sort",
+    "tempo_ms": 0.14,
+    "comparacoes": 1999,
+    "trocas": 0
+  },
+  {
+    "n": 2000,
+    "situacao": "Ordenada",
+    "algoritmo": "Selection Sort",
+    "tempo_ms": 65.27,
+    "comparacoes": 1999000,
+    "trocas": 0
+  },
+  {
+    "n": 2000,
+    "situacao": "Ordenada",
+    "algoritmo": "Merge Sort",
+    "tempo_ms": 1.93,
+    "comparacoes": 10864,
+    "trocas": 21952
+  },
+  {
+    "n": 2000,
+    "situacao": "Inversa",
+    "algoritmo": "Bubble Sort",
+    "tempo_ms": 202.19,
+    "comparacoes": 1999000,
+    "trocas": 1999000
+  },
+  {
+    "n": 2000,
+    "situacao": "Inversa",
+    "algoritmo": "Insertion Sort",
+    "tempo_ms": 137.36,
+    "comparacoes": 1999000,
+    "trocas": 1999000
+  },
+  {
+    "n": 2000,
+    "situacao": "Inversa",
+    "algoritmo": "Selection Sort",
+    "tempo_ms": 65.78,
+    "comparacoes": 1999000,
+    "trocas": 1000
+  },
+  {
+    "n": 2000,
+    "situacao": "Inversa",
+    "algoritmo": "Merge Sort",
+    "tempo_ms": 1.95,
+    "comparacoes": 11088,
+    "trocas": 21952
+  },
+  {
+    "n": 2000,
+    "situacao": "Repetidos",
+    "algoritmo": "Bubble Sort",
+    "tempo_ms": 130.77,
+    "comparacoes": 1994535,
+    "trocas": 965838
+  },
+  {
+    "n": 2000,
+    "situacao": "Repetidos",
+    "algoritmo": "Insertion Sort",
+    "tempo_ms": 58.05,
+    "comparacoes": 967835,
+    "trocas": 965838
+  },
+  {
+    "n": 2000,
+    "situacao": "Repetidos",
+    "algoritmo": "Selection Sort",
+    "tempo_ms": 72.22,
+    "comparacoes": 1999000,
+    "trocas": 1889
+  },
+  {
+    "n": 2000,
+    "situacao": "Repetidos",
+    "algoritmo": "Merge Sort",
+    "tempo_ms": 2.65,
+    "comparacoes": 19204,
+    "trocas": 21952
+  },
+  {
+    "n": 4000,
+    "situacao": "Aleatória",
+    "algoritmo": "Bubble Sort",
+    "tempo_ms": 573.4,
+    "comparacoes": 7991097,
+    "trocas": 3977317
+  },
+  {
+    "n": 4000,
+    "situacao": "Aleatória",
+    "algoritmo": "Insertion Sort",
+    "tempo_ms": 308.92,
+    "comparacoes": 3981309,
+    "trocas": 3977317
+  },
+  {
+    "n": 4000,
+    "situacao": "Aleatória",
+    "algoritmo": "Selection Sort",
+    "tempo_ms": 270.19,
+    "comparacoes": 7998000,
+    "trocas": 3991
+  },
+  {
+    "n": 4000,
+    "situacao": "Aleatória",
+    "algoritmo": "Merge Sort",
+    "tempo_ms": 5.99,
+    "comparacoes": 42818,
+    "trocas": 47904
+  },
+  {
+    "n": 4000,
+    "situacao": "Ordenada",
+    "algoritmo": "Bubble Sort",
+    "tempo_ms": 0.16,
+    "comparacoes": 3999,
+    "trocas": 0
+  },
+  {
+    "n": 4000,
+    "situacao": "Ordenada",
+    "algoritmo": "Insertion Sort",
+    "tempo_ms": 0.28,
+    "comparacoes": 3999,
+    "trocas": 0
+  },
+  {
+    "n": 4000,
+    "situacao": "Ordenada",
+    "algoritmo": "Selection Sort",
+    "tempo_ms": 269.17,
+    "comparacoes": 7998000,
+    "trocas": 0
+  },
+  {
+    "n": 4000,
+    "situacao": "Ordenada",
+    "algoritmo": "Merge Sort",
+    "tempo_ms": 4.3,
+    "comparacoes": 23728,
+    "trocas": 47904
+  },
+  {
+    "n": 4000,
+    "situacao": "Inversa",
+    "algoritmo": "Bubble Sort",
+    "tempo_ms": 803.33,
+    "comparacoes": 7998000,
+    "trocas": 7998000
+  },
+  {
+    "n": 4000,
+    "situacao": "Inversa",
+    "algoritmo": "Insertion Sort",
+    "tempo_ms": 509.65,
+    "comparacoes": 7998000,
+    "trocas": 7998000
+  },
+  {
+    "n": 4000,
+    "situacao": "Inversa",
+    "algoritmo": "Selection Sort",
+    "tempo_ms": 265.34,
+    "comparacoes": 7998000,
+    "trocas": 2000
+  },
+  {
+    "n": 4000,
+    "situacao": "Inversa",
+    "algoritmo": "Merge Sort",
+    "tempo_ms": 4.12,
+    "comparacoes": 24176,
+    "trocas": 47904
+  },
+  {
+    "n": 4000,
+    "situacao": "Repetidos",
+    "algoritmo": "Bubble Sort",
+    "tempo_ms": 566.16,
+    "comparacoes": 7963284,
+    "trocas": 3742814
+  },
+  {
+    "n": 4000,
+    "situacao": "Repetidos",
+    "algoritmo": "Insertion Sort",
+    "tempo_ms": 226.05,
+    "comparacoes": 3746810,
+    "trocas": 3742814
+  },
+  {
+    "n": 4000,
+    "situacao": "Repetidos",
+    "algoritmo": "Selection Sort",
+    "tempo_ms": 232.37,
+    "comparacoes": 7998000,
+    "trocas": 3823
+  },
+  {
+    "n": 4000,
+    "situacao": "Repetidos",
+    "algoritmo": "Merge Sort",
+    "tempo_ms": 5.7,
+    "comparacoes": 42370,
+    "trocas": 47904
+  }
+]
